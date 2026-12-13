@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MICDROP | Студия звукозаписи и саунд-продюсирования</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/normalize.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav class="first-part">
+                <a href="#about">О нас</a>
+                <a href="#services">Услуги</a>
+                <a href="#projects">Проекты</a>
+            </nav>
+                <a href="#" class="logo">
+                    <img class="logo-img" src="images/logo.svg" alt="MICDROP logo" >
+                </a>
+            <nav class="second-part">
+                <a href="#team">Команда</a>
+                <a href="contact.html">Контакты</a>
+                <button class="record" id="record1">Запись</button>
+            </nav>
+
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#about">О нас</a>
+            <a href="#services">Услуги</a>
+            <a href="#projects">Проекты</a>
+            <a href="#team">Команда</a>
+            <a href="contact.html">Контакты</a>
+            <button class="record" id="record3">Запись</button>
+        </div>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <h3 class="dec_text">Студия звукозаписи и саунд-продюсирования</h3>
+            <button class="record-btn" id="record2">ЗАПИСАТЬСЯ В СТУДИЮ</button> 
+        </section>
+
+        <section class="projects" id="projects">
+            <div class="projects_desc">
+                <img src="images/our_projects.svg" alt="Наши проекты" class="projects_title">
+                <p class="projects-desc">Работы, которые прошли путь от демо до финального мастера. Здесь — треки, записанные, сведённые или спродюсированные в нашей студии.</p>
+            </div>
+            <div class="card-holder" id="cardHolder"></div>
+        </section>
+
+        <section class="studio" id="about">
+                <img class="ground" src="images/decor_about.png" alt="ground">
+                <img class="about_st" src="images/o_studii.png" alt="o_studii">
+                <img class="about_st_mobile" src="images/o_studii_mobile.png" alt="o_studii">
+                <div class="about_textblock">
+                    <p>Мы — студия полного цикла для музыкантов, авторов и продюсеров MICDROP. Здесь не просто фиксируют звук — здесь участвуют в создании материала на любом этапе.</p>
+                    <div class="about-desc">
+                        <p>Наша задача — понять, что вы хотите услышать в итоге, и реализовать это без технических компромиссов. Для этого есть три составляющих: экспертность, оборудование и атмосфера.</p>
+                        <button class="more">УЗНАТЬ ПОДРОБНЕЕ</button>
+                    </div>
+                </div>
+            </div>
+            <img class="studio_inter" src="images/studio_inter.png" alt="Интерьер студии MICDROP">
+            <img class="studio_inter_mobile" src="images/studio_inter_mobile.png" alt="Интерьер студии MICDROP"">
+        </section>
+
+        <section class="services" id="services">
+            <h1 class="title_serv">УСЛУГИ</h1>
+            <table class="table_services">
+                <tr>
+                    <td class="td_void"></td>
+                    <td>
+                        <div class="td_content">
+                            <p class="service-name">Обучение Ableton Live, FL Studio</p>
+                            <p class="price">60 BYN / час</p>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="td_content">
+                            <p class="service-name">Звукозапись</p>
+                            <p class="price">50 BYN / час</p>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="td_void"></td>
+                    <td>
+                        <div class="td_content">
+                            <p class="service-name">Сведение и мастеринг</p>
+                            <p class="price">от 100 BYN</p>
+                        </div>
+                    </td>
+                    <td class="td_void"></td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="td_content">
+                            <p class="service-name">Написание аранжировки, текстов</p>
+                            <p class="price">200-400 BYN</p>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="td_content">
+                            <p class="service-name">Песня “под ключ”</p>
+                            <p class="serv_info">текст + аранжировка + запись + сведение</p>
+                            <p class="price">от 1200 BYN</p>
+                        </div>
+                    </td>
+                    <td class="service-info-text">
+                        <p>Мы создаем профессиональное звучание для артистов любого уровня: от написания эксклюзивных аранжировок и текстов до финального сведения и мастеринга. На базе студии доступны оборудованные пространства для репетиций и индивидуальное обучение работе в «Ableton Live» и «FL Studio».</p>
+                    </td>
+                </tr>
+            </table>
+            <div class="services_mobile">
+                <div class="serv_mob">
+                    <p class="service-name">Обучение Ableton Live, FL Studio</p>
+                    <p class="price">60 BYN / час</p>
+                </div>
+                <div class="serv_mob">
+                    <p class="service-name">Звукозапись</p>
+                    <p class="price">50 BYN / час</p>
+                </div>
+                <div class="serv_mob">
+                    <p class="service-name">Сведение и мастеринг</p>
+                    <p class="price">от 100 BYN</p>
+                </div>
+                <div class="serv_mob">
+                    <p class="service-name">Написание аранжировки, текстов</p>
+                    <p class="price">200-400 BYN</p>
+                </div>
+                <div class="serv_mob">
+                    <p class="service-name">Песня “под ключ”</p>
+                    <p class="serv_info">текст + аранжировка + запись + сведение</p>
+                    <p class="price">от 1200 BYN</p>
+                </div>
+                <div class="serv_mob_desc">
+                    <p>Мы создаем профессиональное звучание для артистов любого уровня: от написания эксклюзивных аранжировок и текстов до финального сведения и мастеринга. На базе студии доступны оборудованные пространства для репетиций и индивидуальное обучение работе в «Ableton Live» и «FL Studio».</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="team" id="team">
+            <img class="team_title" src="images/team_title.png" alt="Команда">
+            <img class="team_bg" src="images/black_splash.png" alt="black splash">
+            <table class="table_team">
+                <tr>
+                    <td class="team-desc">
+                        <p>Мы — звукорежиссёры и продюсеры с музыкальным образованием и опытом работы в индустрии. Каждый из нас понимает, что стоит за дорожками: структуру композиции, динамику исполнения и технические нюансы, которые влияют на итоговый результат.</p>
+                    </td>
+                    <td><img src="images/suga.jpg" alt="Главный звукорежиссер" class="team-photo"></td>
+                    <td><img src="images/Diplo.jpg" alt="Саунд-продюсер" class="team-photo"></td>
+                </tr>
+                <tr>
+                    <td><img src="images/jayz.jpg" alt="Аранжировщик" class="team-photo"></td>
+                    <td><img src="images/stuart 1.jpg" alt="Специалист по сведению" class="team-photo"></td>
+                    <td class="td_void"></td>
+                </tr>
+                <tr>
+                    <td class="team-credo">
+                        <p>Мы работаем открыто: если у вас есть вопросы о процессе, оборудовании или решениях — объясним без сложной терминологии.</p>
+                    </td>
+                    <td><img src="images/ppdog.jpg" alt="Процессор работы" class="team-photo"></td>
+                </tr>
+            </table>
+            <div class="team_mobile">
+                <div class="team_block">
+                    <p>Мы — звукорежиссёры и продюсеры с музыкальным образованием и опытом работы в индустрии. Каждый из нас понимает, что стоит за дорожками: структуру композиции, динамику исполнения и технические нюансы, которые влияют на итоговый результат.</p>
+                    <img src="images/suga.jpg" alt="Главный звукорежиссер" class="team-photo"></td>
+                </div>
+                <div class="team_block">
+                    <img src="images/Diplo.jpg" alt="Саунд-продюсер" class="team-photo"></td>
+                    <img src="images/jayz.jpg" alt="Аранжировщик" class="team-photo"></td>
+                </div>
+                <div class="team_block">
+                    <img src="images/stuart 1.jpg" alt="Специалист по сведению" class="team-photo"></td>
+                    <img src="images/ppdog.jpg" alt="Процессор работы" class="team-photo"></td>
+                </div>
+                <p>Мы работаем открыто: если у вас есть вопросы о процессе, оборудовании или решениях — объясним без сложной терминологии.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container1">
+            <div class="info">
+                <div class="info_block">
+                    <p class="title_info">МОБ. ТЕЛЕФОН</p>
+                    <p class="desc_info">+375 29 7403 322</p>
+                </div>
+                <div class="info_block">
+                    <p class="title_info">E-MAIL</p>
+                    <p class="desc_info">micdropstudio@gmail.com</p>
+                </div>
+                <div class="info_block">
+                    <p class="title_info">АДРЕС</p>
+                    <p class="desc_info">г. Минск, ул. Веры Хоружей, 22, 6 этаж, оф. 605</p>
+                </div>
+            </div>
+            <div class="footer_menu">
+                <p class="copyright">MICDROP © 2026 — Все права защищены</p>
+                <a href="#" class="logo">
+                    <img class="logo-img" src="images/logo_white.svg" alt="MICDROP logo" >
+                </a>
+                <div class="social_icons">
+                    <a href="https://t.me/yourchannel" class="icon-link" title="Telegram">
+                        <svg class="icon_tg" width="59" height="48" viewBox="0 0 59 48" fill="#ffffff" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4.08629 20.8251C19.9133 13.9981 30.4672 9.50084 35.7478 7.32609C50.8226 1.11566 53.957 0.0375095 55.9999 0.000586578C58.5075 -0.0400286 59.1712 2.03504 58.9647 4.19872C58.1498 12.6984 54.6134 33.3198 52.8139 42.8385C51.2282 51.2459 45.5936 47.609 40.5048 44.3044C35.7257 41.2028 33.0264 39.2755 28.3874 36.2478C23.0293 32.7512 26.503 30.8312 29.5564 27.6891C30.3566 26.8657 44.2476 14.3599 44.5168 13.2227C44.7381 12.2774 43.901 11.9931 43.1414 12.1667C42.662 12.2738 35.0287 17.2694 20.2415 27.15C18.0732 28.6232 16.1115 29.3395 14.3525 29.3026C11.9187 29.2509 6.01857 27.15 0.0447072 23.7937C-0.312987 22.7709 1.51605 21.8368 4.08629 20.8251Z" />
+                        </svg>
+                    </a>
+                    <a href="https://api.whatsapp.com/" class="icon-link" title="WhatsApp">
+                        <svg class="icon_whatsapp" width="48" height="48" viewBox="0 0 48 48" fill="#ffffff" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M8.199 35.352C6.075 31.779 4.536 28.128 4.536 23.883C4.536 13.185 13.251 4.512 24 4.512C34.749 4.512 43.464 13.185 43.464 23.883C43.464 34.578 34.749 43.251 24 43.251C20.004 43.251 16.512 41.895 13.08 40.014C10.878 40.554 8.676 41.1 6.48 41.664C7.065 39.564 7.641 37.458 8.199 35.352ZM0 48C0 48 8.832 45.696 12.441 44.82C15.985 46.7576 19.9609 47.7689 24 47.76C37.254 47.76 48 37.068 48 23.88C48 10.692 37.254 0 24 0C10.746 0 0 10.692 0 23.88C0 28.317 1.215 32.466 3.33 36.024C2.787 38.079 0 48 0 48ZM24.354 28.089C23.0912 26.8267 21.8262 25.5667 20.559 24.309C18.924 22.581 18.621 20.979 19.383 20.415L20.943 19.521C21.1743 19.3883 21.3771 19.2112 21.5398 18.9998C21.7024 18.7885 21.8218 18.5471 21.8909 18.2896C21.96 18.032 21.9776 17.7633 21.9426 17.4989C21.9076 17.2346 21.8208 16.9797 21.687 16.749L19.347 12.717C19.0755 12.2502 18.6302 11.91 18.1085 11.7705C17.5868 11.6311 17.0312 11.7039 16.563 11.973L15 12.87C9.945 15.774 15.813 25.104 18.27 27.546L21.102 30.366C23.556 32.808 32.931 38.646 35.85 33.618L36.75 32.067C36.884 31.8362 36.9711 31.5812 37.006 31.3166C37.041 31.052 37.0233 30.7831 36.9538 30.5254C36.8844 30.2677 36.7646 30.0263 36.6014 29.8152C36.4382 29.604 36.2348 29.4272 36.003 29.295L31.953 26.967C31.4847 26.6975 30.9289 26.6242 30.4068 26.763C29.8846 26.9018 29.4386 27.2415 29.166 27.708L28.266 29.259C27.702 30.015 26.091 29.715 24.351 28.089H24.354Z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/" class="icon-link" title="Instagram">
+                        <svg class="icon_insta" width="48" height="48" viewBox="0 0 48 48" fill="#ffffff" xmlns="http://www.w3.org/2000/svg">
+                        <g clip-path="url(#clip0_205_125)">
+                        <path d="M24 4.324C30.408 4.324 31.168 4.348 33.698 4.464C36.314 4.584 39.008 5.18 40.914 7.086C42.838 9.01 43.416 11.678 43.536 14.302C43.652 16.832 43.676 17.592 43.676 24C43.676 30.408 43.652 31.168 43.536 33.698C43.418 36.3 42.808 39.02 40.914 40.914C38.99 42.838 36.324 43.416 33.698 43.536C31.168 43.652 30.408 43.676 24 43.676C17.592 43.676 16.832 43.652 14.302 43.536C11.72 43.418 8.964 42.794 7.086 40.914C5.172 39 4.584 36.306 4.464 33.698C4.348 31.168 4.324 30.408 4.324 24C4.324 17.592 4.348 16.832 4.464 14.302C4.582 11.71 5.198 8.974 7.086 7.086C9.006 5.166 11.684 4.584 14.302 4.464C16.832 4.348 17.592 4.324 24 4.324ZM24 0C17.482 0 16.664 0.028 14.104 0.144C10.394 0.314 6.71 1.346 4.028 4.028C1.336 6.72 0.314 10.396 0.144 14.104C0.028 16.664 0 17.482 0 24C0 30.518 0.028 31.336 0.144 33.896C0.314 37.602 1.35 41.296 4.028 43.972C6.718 46.662 10.4 47.686 14.104 47.856C16.664 47.972 17.482 48 24 48C30.518 48 31.336 47.972 33.896 47.856C37.604 47.686 41.292 46.652 43.972 43.972C46.666 41.278 47.686 37.604 47.856 33.896C47.972 31.336 48 30.518 48 24C48 17.482 47.972 16.664 47.856 14.104C47.686 10.394 46.652 6.708 43.972 4.028C41.286 1.342 37.594 0.312 33.896 0.144C31.336 0.028 30.518 0 24 0Z" />
+                        <path d="M23.9998 11.6758C17.1938 11.6758 11.6758 17.1938 11.6758 23.9998C11.6758 30.8058 17.1938 36.3238 23.9998 36.3238C30.8058 36.3238 36.3238 30.8058 36.3238 23.9998C36.3238 17.1938 30.8058 11.6758 23.9998 11.6758ZM23.9998 31.9998C19.5818 31.9998 15.9998 28.4178 15.9998 23.9998C15.9998 19.5818 19.5818 15.9998 23.9998 15.9998C28.4178 15.9998 31.9998 19.5818 31.9998 23.9998C31.9998 28.4178 28.4178 31.9998 23.9998 31.9998Z" />
+                        <path d="M36.8116 14.0676C38.4022 14.0676 39.6916 12.7782 39.6916 11.1876C39.6916 9.59704 38.4022 8.30762 36.8116 8.30762C35.2211 8.30762 33.9316 9.59704 33.9316 11.1876C33.9316 12.7782 35.2211 14.0676 36.8116 14.0676Z" />
+                        </g><defs><clipPath id="clip0_205_125"><rect width="48" height="48" /></clipPath></defs>
+                        </svg>
+                    </a>
+                    <a href="https://www.tiktok.com/" class="icon-link" title="TikTok">
+                        <svg class="icon_tiktok" width="41" height="48" viewBox="0 0 41 48" fill="#ffffff" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M27.4492 0H21.4665V33.0859C21.4109 34.5224 20.9113 35.906 20.0371 37.0449C19.1629 38.1838 17.9573 39.0217 16.5874 39.4425C10.6491 41.2493 6.02971 34.519 8.50001 29.6333C9.24091 28.1951 10.46 27.0626 11.9459 26.4319C13.4319 25.8013 15.0909 25.7124 16.6353 26.1807V17.7738C8.17883 17.7738 3.65849 22.3338 2.11413 24.7064C0.313505 27.4733 -0.451844 30.9601 0.269088 34.9921C1.90912 44.1293 10.5774 50.6917 20.1032 46.9099C22.9185 45.7871 25.3326 43.8413 27.0324 41.325C28.7322 38.8086 29.6392 35.8378 29.6359 32.7979V16.0458C32.9502 18.4458 36.9238 19.7315 41 19.7212V11.4926C36.2747 11.4755 28.2453 4.31316 27.4492 0Z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.facebook.com/" class="icon-link" title="Facebook">
+                        <svg class="icon_facebook" width="48" height="48" viewBox="0 0 48 48" fill="#ffffff" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_205_130)">
+                            <path d="M48 24.1465C48 36.1245 39.212 46.0545 27.74 47.8565V31.1305H33.318L34.38 24.2105H27.74V19.7205C27.74 17.8265 28.668 15.9825 31.64 15.9825H34.658V10.0905C34.658 10.0905 31.918 9.62248 29.3 9.62248C23.832 9.62248 20.26 12.9365 20.26 18.9345V24.2085H14.182V31.1285H20.26V47.8545C8.79 46.0505 0 36.1225 0 24.1465C0 10.8925 10.746 0.146484 24 0.146484C37.254 0.146484 48 10.8905 48 24.1465Z" />
+                            </g><defs><clipPath id="clip0_205_130"><rect width="48" height="48" /></clipPath></defs>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div class="modal" id="formModal" style="display: none;">
+        <div class="modal-content">
+        <span class="close">&times;</span>
+        <form>
+            <div class="name_input">
+            <label>Ваше Имя*</label>
+            <input type="text" placeholder="Чон Гук Тэхёнович" required>
+            </div>
+
+            <div class="name_input">
+            <label>Номер телефона*</label>
+            <input type="tel" placeholder="+375 29 4563098">
+            </div>
+            
+            <div class="name_input">
+            <label>E-mail*</label>
+            <input type="email" placeholder="thehalblood@gmail.com" required>
+            </div>
+            
+            <label>Услуга</label>
+            <select class="serv" required>
+                <option value="">Выберите услугу</option>
+                <option>Запись в студии</option>
+                <option>Сведение</option>
+                <option>Мастеринг</option>
+            </select>
+            
+            <label>Комментарий</label>
+            <textarea rows="3"></textarea>
+            
+            <p style="font-size: 16px; color: #666; margin-top: 10px;">* - поля, обязательные для заполнения</p>
+            
+            <button type="submit">Отправить</button>
+        </form>
+        </div>
+</div>
+</body>
+<script>
+
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('active');
+        mobileMenu.classList.toggle('active');
+    });
+
+    const mobileLinks = mobileMenu.querySelectorAll('a');
+    mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            mobileMenu.classList.remove('active');
+        });
+    });
+
+    
+    let projectsData = [
+        {
+            cover: "images/txt_upside.jpg",
+            title: "Upside Down Kiss",
+            artist: "TXT",
+            audio: "music/Tomorrow X Together - Upside Down Kiss.mp3"
+        },
+        {
+            cover: "images/everything_black.jpg",
+            title: "Everything Black",
+            artist: "Unlike Pluto, Mike Taylor",
+            audio: "music/Unlike Pluto ft. Mike Taylor - Everything Black.mp3"
+        },
+        {
+            cover: "images/bts_fya.jpg",
+            title: "FYA",
+            artist: "BTS",
+            audio: "music/BTS - FYA.mp3"
+        },
+        {
+            cover: "images/cortis_redred.png",
+            title: "REDRED",
+            artist: "CORTIS",
+            audio: "music/REDRED.mp3"
+        },
+        {
+            cover: "images/bad_bunny.jpg",
+            title: "La Romana",
+            artist: "Bad Bunny, El Alfa",
+            audio: "music/Bad Bunny & El Alfa - La Romana.mp3"
+        }
+    ];
+
+    let currentAudio = null;
+    let currentPlayingCard = null;
+    let cards = [];
+
+    function formatTime(seconds) {
+        if (isNaN(seconds)) return '0:00';
+        const mins = Math.floor(seconds / 60);
+        const secs = Math.floor(seconds % 60);
+        return `${mins}:${secs.toString().padStart(2, '0')}`;
+    }
+
+    function renderCards() {
+        const cardHolder = document.getElementById('cardHolder');
+        if (!cardHolder) return;
+        
+        cardHolder.innerHTML = '';
+        
+        projectsData.forEach((project, index) => {
+            const card = document.createElement('div');
+            card.className = 'card';
+            if (index === 2) card.classList.add('active');
+            else if (index === 1) card.classList.add('prev-active');
+            else if (index === 3) card.classList.add('next-active');
+            
+            card.innerHTML = `
+                <img src="${project.cover}" class="cover">
+                <div class="card-info">
+                    <p class="track_name">${project.title}</p>
+                    <p class="artist_name">${project.artist}</p>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                    <div class="time-info">
+                        <span class="current-time">0:00</span>
+                        <span class="duration">0:00</span>
+                    </div>
+                </div>
+                <div class="card-controls">
+                    <button class="control-btn prev-track">
+                        <img src="prev.svg" class="btn-icon">
+                    </button>
+                    <button class="control-btn play-pause">
+                        <img src="play.svg" class="play-icon">
+                        <img src="pause.svg" class="pause-icon" style="display: none;">
+                    </button>
+                    <button class="control-btn next-track">
+                        <img src="next.svg" class="btn-icon">
+                    </button>
+                </div>
+            `;
+            
+            cardHolder.appendChild(card);
+        });
+        
+        cards = document.querySelectorAll('.card');
+        attachEventListeners();
+    }
+
+    function stopAllAudio() {
+        if (currentAudio) {
+            currentAudio.pause();
+            currentAudio = null;
+        }
+        
+        currentPlayingCard = null;
+        
+        document.querySelectorAll('.progress-fill').forEach(fill => {
+            fill.style.width = '0%';
+        });
+        
+        document.querySelectorAll('.current-time').forEach(time => {
+            time.textContent = '0:00';
+        });
+        
+        document.querySelectorAll('.play-pause').forEach(btn => {
+            const playIcon = btn.querySelector('.play-icon');
+            const pauseIcon = btn.querySelector('.pause-icon');
+            if (playIcon && pauseIcon) {
+                playIcon.style.display = 'block';
+                pauseIcon.style.display = 'none';
+            }
+        });
+    }
+
+    function playTrack(audioSrc, cardElement) {
+
+        if (currentAudio) {
+            currentAudio.pause();
+
+            if (currentPlayingCard) {
+                const oldPlayBtn = currentPlayingCard.querySelector('.play-pause');
+                if (oldPlayBtn) {
+                    const oldPlayIcon = oldPlayBtn.querySelector('.play-icon');
+                    const oldPauseIcon = oldPlayBtn.querySelector('.pause-icon');
+                    oldPlayIcon.style.display = 'block';
+                    oldPauseIcon.style.display = 'none';
+                }
+            }
+        }
+        
+        currentAudio = new Audio(audioSrc);
+        currentAudio.play();
+        currentPlayingCard = cardElement;
+        
+        const playBtn = cardElement.querySelector('.play-pause');
+        const playIcon = playBtn.querySelector('.play-icon');
+        const pauseIcon = playBtn.querySelector('.pause-icon');
+        const fillElement = cardElement.querySelector('.progress-fill');
+        const currentTimeElement = cardElement.querySelector('.current-time');
+        const durationElement = cardElement.querySelector('.duration');
+        const progressBar = cardElement.querySelector('.progress-bar');
+        
+        playIcon.style.display = 'none';
+        pauseIcon.style.display = 'block';
+        
+        currentAudio.addEventListener('loadedmetadata', () => {
+            durationElement.textContent = formatTime(currentAudio.duration);
+        });
+        
+        currentAudio.addEventListener('timeupdate', () => {
+            if (currentAudio && currentAudio.duration) {
+                const progress = (currentAudio.currentTime / currentAudio.duration) * 100;
+                fillElement.style.width = `${progress}%`;
+                currentTimeElement.textContent = formatTime(currentAudio.currentTime);
+            }
+        });
+        
+        currentAudio.addEventListener('ended', () => {
+            playIcon.style.display = 'block';
+            pauseIcon.style.display = 'none';
+            fillElement.style.width = '0%';
+            currentTimeElement.textContent = '0:00';
+            currentAudio = null;
+            currentPlayingCard = null;
+        });
+        
+        const handleSeek = (e) => {
+            if (!currentAudio || !currentAudio.duration) return;
+            const rect = progressBar.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const width = rect.width;
+            const percent = x / width;
+            currentAudio.currentTime = percent * currentAudio.duration;
+        };
+        progressBar.addEventListener('click', handleSeek);
+    }
+
+    function pauseTrack(cardElement) {
+        if (currentAudio) {
+            currentAudio.pause();
+            const playBtn = cardElement.querySelector('.play-pause');
+            const playIcon = playBtn.querySelector('.play-icon');
+            const pauseIcon = playBtn.querySelector('.pause-icon');
+            playIcon.style.display = 'block';
+            pauseIcon.style.display = 'none';
+        }
+    }
+
+    function resumeTrack(cardElement) {
+        if (currentAudio) {
+            currentAudio.play();
+            const playBtn = cardElement.querySelector('.play-pause');
+            const playIcon = playBtn.querySelector('.play-icon');
+            const pauseIcon = playBtn.querySelector('.pause-icon');
+            playIcon.style.display = 'none';
+            pauseIcon.style.display = 'block';
+        }
+    }
+
+    function nextTrack() {
+        const firstCard = projectsData.shift();
+        projectsData.push(firstCard);
+        renderCards();
+        
+        setTimeout(() => {
+            const activeCard = document.querySelector('.card.active');
+            if (activeCard) {
+                playTrack(projectsData[2].audio, activeCard);
+            }
+        }, 100);
+    }
+
+    function prevTrack() {
+        const lastCard = projectsData.pop();
+        projectsData.unshift(lastCard);
+        renderCards();
+        
+        setTimeout(() => {
+            const activeCard = document.querySelector('.card.active');
+            if (activeCard) {
+                playTrack(projectsData[2].audio, activeCard);
+            }
+        }, 100);
+    }
+
+    function attachEventListeners() {
+        cards.forEach((card, idx) => {
+
+            const playBtn = card.querySelector('.play-pause');
+            playBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                const isActive = card.classList.contains('active');
+                const isPlaying = currentAudio && !currentAudio.paused;
+                const isSameCard = currentPlayingCard === card;
+                
+
+                if (isSameCard) {
+                    if (isPlaying) {
+
+                        pauseTrack(card);
+                    } else if (currentAudio && currentAudio.paused) {
+
+                        resumeTrack(card);
+                    }
+                } else {
+
+                    playTrack(projectsData[idx].audio, card);
+                }
+            });
+            
+
+            const nextBtn = card.querySelector('.next-track');
+            nextBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                nextTrack();
+            });
+            
+            const prevBtn = card.querySelector('.prev-track');
+            prevBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                prevTrack();
+            });
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        renderCards();
+    });
+
+    window.addEventListener('scroll', () => {
+        const header = document.querySelector('header');
+        if (header) {
+            header.classList.toggle('active', window.scrollY > 0);
+        }
+    });
+
+    const btn1 = document.getElementById('record1');
+    const btn2 = document.getElementById('record2');
+    const btn3 = document.getElementById('record3');
+    const modal = document.getElementById('formModal');
+
+    btn1.onclick = btn2.onclick = btn3.onclick = function() {
+        modal.style.display = 'block';
+    }
+
+    const closeBtn = document.querySelector('.close');
+
+    closeBtn.onclick = function() {
+        modal.style.display = 'none';
+    }
+
+</script>
+</html>
