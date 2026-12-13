@@ -1,0 +1,1661 @@
+@font-face {
+  font-family: 'Discover';
+  src: url('../fonts/discovery.otf') format('opentype');
+  font-weight: normal; 
+  font-style: normal;  
+}
+
+@font-face {
+  font-family: 'Smile';
+  src: url('../fonts/neversmile.otf') format('opentype');
+  font-weight: normal; 
+  font-style: normal;  
+}
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+header{
+    z-index: 100;
+    position: sticky;
+    top: 0;
+}
+
+header.active{
+    background: #ffffff;
+}
+
+.container{
+    max-width: 1720px;
+    margin: 10px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a {
+    color: #111111;
+    border: 1px solid #111111;
+    border-radius: 25px;
+    padding: 10px 15px;
+    text-decoration: none;
+    font-family: 'Discover';
+    font-size: 24px;
+    white-space: nowrap;
+}
+
+.first-part, .second-part{
+    display: flex;
+}
+
+.first-part a:hover, .second-part a:hover{
+    border: 1px solid #C10000;
+    color: #C10000;
+}
+
+.first-part a:nth-child(2){
+    margin-left: 206px;
+}
+
+.first-part a:nth-child(3){
+    margin-left: 20px;
+}
+
+a.logo{
+    border: none;
+    margin-left: -10px;
+}
+
+.logo-img{
+    width: 100px;
+}
+
+.second-part a:nth-child(2){
+    margin-left: 20px;
+    margin-right: 120px;
+}
+
+.second-part button{
+    background: #C10000;
+    border-radius: 25px;
+    padding: 10px 15px;
+    text-decoration: none;
+    font-family: 'Discover';
+    font-size: 24px;
+    white-space: nowrap;
+    color: #111111;
+    cursor: pointer;
+    border: 1px solid #C10000;
+}
+
+.second-part button:hover{
+    background: none;
+    border: 1px solid #C10000;
+    color: #C10000;
+}
+
+.hero{
+    background: #f0f0f0 url('../images/bg_hero.png') no-repeat top / cover;
+    display: grid;
+    align-items: center;
+    margin-top: -110px;
+    padding: 800px 0 100px;
+    text-align: center;
+}
+
+.dec_text{
+    font-family: 'Discover';
+    font-size: 36px;
+    font-weight: 400;
+    color: #f0f0f0;
+    max-width: 500px;
+    margin: 0 auto;
+    line-height: 150%;
+}
+
+.record-btn{
+    margin: 50px auto 0;    
+    font-family: 'Discover';
+    font-size: 30px;
+    color: #f0f0f0;
+    background: #C10000;
+    border-radius: 30px;
+    padding: 20px 25px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+.record-btn:hover{
+    color: #C10000;
+    background: #f0f0f0;
+}
+
+.projects{
+    background: #0C0909;
+}
+
+.projects_desc{
+    background: #0C0909 url('../images/section2.png') no-repeat top / cover;
+    padding: 135px 0 300px;
+}
+
+.projects_title{
+    width: 708px;
+    display: flex;
+    justify-self: end;
+    margin-right: 243px;
+}
+
+.projects-desc{
+    color: #f0f0f0;
+    font-family: 'Discover';
+    font-size: 24px;
+    margin: 40px 390px 0 0;
+    width: 424px;
+    text-align: justify;
+    display: flex;
+    justify-self: end;
+}
+
+.card-holder {
+    background: #0C0909 url('../images/cards_decor.png') no-repeat center / contain;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    overflow-x: auto;
+    position: relative;
+    padding-bottom: 130px;
+}
+
+.card-holder:empty::before {
+    content: "Загрузка проектов...";
+    color: white;
+    text-align: center;
+    padding: 40px;
+    font-family: 'Discover';
+    font-size: 32px;
+}
+
+.card{
+    background: #0C0909;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 40px 20px;
+    position: relative;
+}
+
+.card.active{
+    background: #080606;
+    z-index: 10;
+}
+
+.card.prev-active{
+    transform: translateX(80px) scale(0.7);
+    z-index: 5;
+    filter: brightness(40%);
+}
+
+.card.next-active{
+    transform: translateX(-80px) scale(0.75);
+    z-index: 5;
+    filter: brightness(40%);
+}
+
+.card:first-of-type{
+    transform: translateX(250px) scale(0.6);
+    filter: brightness(15%);
+}
+
+.card:last-of-type{
+    transform: translateX(-250px) scale(0.6);
+    filter: brightness(15%);
+}
+
+.card-controls{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.card-controls button{
+    background: none;
+    border: none;
+}
+
+.cover{
+    width: 280px;
+    margin-top: 50px;
+}
+
+.track_name{
+    color: #f0f0f0;
+    font-family: 'Discover';
+    font-size: 36px;
+    margin: 20px auto 0;
+    text-align: center;
+}
+
+.artist_name{
+    color: #f0f0f077;
+    font-family: 'Discover';
+    font-size: 20px; 
+    margin: 10px auto 15px;
+    text-align: center;
+}
+
+.progress-container {
+    width: 100%;
+    padding: 0 10px;
+    margin: 10px 0;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 2px;
+    cursor: pointer;
+    position: relative;
+    margin-bottom: 5px;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: #C10000;
+    border-radius: 2px;
+    transition: width 0.1s linear;
+}
+
+.time-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.6);
+    font-family: 'Discover', monospace;
+}
+
+.card.active .progress-bar {
+    height: 6px;
+}
+
+.card.active .time-info {
+    font-size: 12px;
+}
+
+.studio{
+    background: #C10000 url('../images/bg_about.png') no-repeat left / auto;
+    position: relative;
+}
+
+.about_st{
+    margin: 0 auto;
+    display: block;
+    padding-bottom: 205px;
+}
+
+.about_st_mobile{
+    display: none;
+}
+
+.about_textblock{
+    display: block;
+    width: 420px;
+    position: absolute;
+    right: 235px;
+    top: 580px;
+}
+
+.ground{
+    width: 100%;
+}
+
+.about_textblock p{
+    color: #f0f0f0;
+    font-family: 'Discover';
+    font-size: 24px; 
+    text-align: justify;
+    margin-bottom: 30px;
+}
+
+.about_textblock p:first-of-type{
+    text-indent: 260px;
+}
+
+.more{
+    color: #f0f0f0;
+    font-family: 'Discover';
+    font-size: 24px;
+    border-radius: 25px; 
+    background: #0C0909;
+    padding: 15px 72px;
+    border-style: none;
+}
+
+.more:hover{
+    background: #f0f0f0;
+    color: #C10000;
+    cursor: pointer;
+}
+
+.studio_inter{
+    position: absolute;
+    bottom: -27%;
+    width: 100%;
+}
+
+.studio_inter_mobile{
+    display: none;
+}
+
+.services{
+    background: #0C0909 url(../images/service_bg.png) no-repeat;
+    background-position: -70px 40%;
+    padding-bottom: 145px;
+}
+
+.title_serv{
+    font-family: 'Smile';
+    font-size: 190px;
+    font-weight: 300;
+    color: #ffffff;
+    margin: 0;
+    padding: 320px 0 70px 245px;
+}
+
+.table_services td:not(.td_void, .service-info-text){
+    background: #1F1F1F;
+    font-family: 'Discover';
+    padding: 20px 30px;
+}
+
+.services_mobile{
+    display: none;
+}
+
+.td_content{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.table_services{
+    border-collapse: separate; 
+    border-spacing: 25px;
+    margin: 0 auto;
+}
+
+.table_services tr td:nth-of-type(1){
+    width: 402px;
+}
+
+.table_services tr:nth-of-type(1) td{
+    height: 183px;
+}
+
+.table_services tr td:nth-of-type(2){
+    width: 508px;
+}
+
+.table_services tr:nth-of-type(2) td{
+    height: 134px;
+}
+
+.table_services tr td:nth-of-type(3){
+    width: 410px;
+}
+
+.table_services tr:nth-of-type(3) td{
+    height: 206px;
+}
+
+.td_void{
+    background: none;
+}
+
+.price{
+    color: #C10000;
+    font-size: 44px;
+}
+
+.service-name{
+    color: #ffffff;
+    font-size: 36px;
+}
+
+.serv_info{
+    color: #8E8B8B;
+    font-size: 28px;
+}
+
+.service-info-text{
+    background: none;
+    color: #ffffff;
+    font-family: 'Discover';
+    font-size: 24px;
+    text-align: justify;
+}
+
+.team{
+    background: #ffffff;
+    font-family: 'Discover';
+    font-size: 24px;
+    position: relative;
+}
+
+.team_title{
+    width: 100%;
+    padding: 70px 0 50px;
+}
+
+.team_mobile{
+    display: none;
+}
+
+.table_team{
+    border-collapse: collapse; 
+    border-spacing: 0px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.table_team td{
+    width: 478px;
+    height: 478px;
+}
+
+.table_team img:not(.td_void img){
+    width: 478px;
+    height: 478px;
+    display: block;
+}
+
+.team_bg{
+    position: absolute;
+    right: 11%;
+    top: 37%;
+    z-index: 1;
+}
+
+.table_team tr:not(tr:nth-of-type(2)) td:nth-of-type(1){
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+
+.table_team p:not(.team-credo p){
+    text-align: justify;
+    width: 434px;
+}
+
+.table_team .team-credo p{
+    text-align: justify;
+    margin-top: 85px;
+    width: 365px;
+}
+
+footer{
+    background: #0C0909;
+    padding-top: 40px;
+    font-family: 'Discover';
+}
+
+.container1{
+    margin: 0 auto;
+    max-width: 1720px;
+}
+
+.info{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 70px;
+}
+
+.title_info{
+    color: #C10000;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.desc_info{
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.info_block:nth-of-type(2){
+    margin-left: -200px;
+}
+
+.footer_menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.copyright{
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.social_icons{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.icon_tg:hover{
+    fill: #0088cc;
+}
+
+.icon_whatsapp:hover{
+    fill: #2cb742;
+}
+
+.icon_insta:hover{
+    fill: #e1306c;
+}
+
+.icon_tiktok:hover{
+    fill: #2af0ea;
+}
+
+.icon_facebook:hover{
+    fill: #1877f2;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.854);
+    z-index: 1000;
+}
+
+.modal-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #0C0909;
+    padding: 50px;
+    width: 510px;
+    height: auto;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;  
+    color: #ffffff;
+    font-family: 'Discover';
+}
+
+.name_input:first-of-type label{
+    margin-top: 50px;
+}
+
+label{
+    font-size: 24px;
+}
+
+form input{
+    margin-bottom: 50px;
+    background: none;
+    color: #8E8B8B;
+    border: none;
+    border-bottom: 1px solid #ffffff;
+    padding-bottom: 5px;
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 80px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #ffffff;
+}
+
+label, input, select, textarea {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.close:hover {
+    color: #000;
+}
+
+.name_input{
+    display: block;
+}
+
+form button{
+    font-size: 28px;
+    padding: 15px 25px;
+    background: #C10000;
+    color: #ffffff;
+    border-radius: 25px;
+    margin: 35px auto 20px;
+    border: none;
+}
+
+form button:hover{
+    background: #ffffff;
+    color: #C10000;
+    cursor: pointer;
+}
+
+.serv{
+    border-radius: 25px;
+    border: 1px solid #ffffff;
+    background: none;
+    padding: 15px 20px;
+    width: 260px;
+    color: #ffffff;
+    margin-bottom: 35px;
+}
+
+option{
+    color: #000;
+}
+
+textarea{
+    background: none;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    padding: 10px;
+    font-size: 24px;
+}
+
+/* Гамбургер-меню */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 22px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 200;
+}
+
+.hamburger span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background: #111111;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(6px, 7px);
+    background: #ffffff;
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -7px);
+    background: #ffffff;
+}
+
+.mobile-menu {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    background: #0C0909;
+    padding: 30px 0px;
+    position: absolute;
+    top: -12%;
+    left: 0;
+    width: 100%;
+    z-index: 150;
+}
+
+.mobile-menu.active {
+    display: flex;
+}
+
+.mobile-menu a {
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 25px;
+    padding: 10px;
+    text-decoration: none;
+    font-family: 'Discover';
+    font-size: 16px;
+    width: 30%;
+    text-align: center;
+}
+
+.mobile-menu a:hover {
+    border-color: #C10000;
+    color: #C10000;
+}
+
+.mobile-menu button {
+    background: #C10000;
+    border-radius: 25px;
+    padding: 10px;
+    font-family: 'Discover';
+    font-size: 20px;
+    color: #111111;
+    cursor: pointer;
+    border: 1px solid #C10000;
+    width: 35%;
+}
+
+/* АДАПТИВ --- СМАРТФОН*/
+@media (max-width: 768px) {
+    body{
+        overflow-x: hidden;
+        max-width: 100%;
+    }
+
+    .container {
+        justify-content: space-between;
+        margin: 10px 30px;
+        align-items: center;
+    }
+
+    /*ХЭДЕР*/
+    .logo-img{
+    width: 75px;
+    }
+
+    .first-part,
+    .second-part {
+        display: none !important;
+    }
+    
+    .hamburger {
+        display: flex;
+    }
+
+    /*ПРИВЕТСТВИЕ*/
+    .hero{
+    background: #f0f0f0 url('../images/bg_hero_mobile.png') no-repeat top / cover;
+    padding: 65% 0 0;
+    }
+
+    .dec_text{
+    font-size: 14px;
+    max-width: 170px;
+    margin: 0 auto;
+    }
+
+    .record-btn{  
+        font-size: 16px;
+        padding: 15px;
+        margin: 20px auto 0;   
+    }
+    /*ПРОЕКТЫ*/
+    .projects_desc{
+    background: #0C0909 url('../images/section2.png') no-repeat 20% 0% / cover;
+    padding: 15% 0;
+    }
+
+    .projects_title{
+        width: 65%;
+        display: flex;
+        justify-self: end;
+        margin-right: 10%;
+    }
+
+    .projects-desc{
+    font-size: 14px;
+    margin: 20px 10% 0 0;
+    width: 53%;
+    }
+
+    .card-holder {
+    background: #0C0909 url('../images/cards_decor.png') no-repeat center / cover;
+    gap: 10px;
+    padding-bottom: 20px;
+    overflow-x: hidden;
+    }
+
+    .card{
+    background: #0C0909;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 20px 15px;
+    position: relative;
+    }
+
+    .card.prev-active{
+        transform: translateX(70px) scale(0.65);
+        z-index: 5;
+        filter: brightness(40%);
+    }
+
+    .card.next-active{
+        transform: translateX(-70px) scale(0.65);
+        z-index: 5;
+        filter: brightness(40%);
+    }
+
+    .card:first-of-type, .card:last-of-type{
+        display: none;
+    }
+
+    .cover{
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    .track_name{
+        font-size: 18px;
+        margin: 17px auto 0;
+    }
+
+    .artist_name{
+        font-size: 12px; 
+        margin: 5px auto 0;
+    }
+
+    .card.active .progress-bar {
+        height: 4px;
+    }
+
+    .card.active .time-info {
+        font-size: 10px;
+    }
+
+    .btn-icon{
+        width: 30px;
+        height: auto;
+    }
+
+    .play-icon, .pause-icon{
+        width: 52px;
+        height: auto;
+    }
+
+    /*О СТУДИИ*/
+    .studio{
+    background: #C10000 url('../images/bg_about.png') no-repeat left / contain;
+    }
+
+    .about_st_mobile{
+    padding-bottom: 20%;
+    max-width: 90%;
+    display: block;
+    margin: 0 auto;
+    }
+
+    .about_st{
+        display: none;
+    }
+
+    .ground{
+        max-width: 100%;
+    }
+
+    .about_textblock{
+        display: flex;
+        justify-content: space-between;
+        position: absolute;
+        top: 35%;
+        right: 0;
+        width: 100%;
+    }
+
+    .about_textblock p{
+        width: 115px;
+        font-size: 12px; 
+        padding: 0 15px;
+        text-align: left;
+        margin-bottom: 10px;
+}
+    .about_textblock p:first-of-type{
+        text-indent: 0px;
+}
+
+    .about-desc{
+        margin-left: 30px;
+        padding-left: 0;
+        display: block;
+        justify-content: start;
+}
+    .more{
+        display: none;
+    }
+
+    .studio_inter_mobile{
+        display: block;
+        width: 100%;
+        position: absolute;
+        bottom: -30%;
+    }
+
+    .studio_inter{
+        display: none;
+    }
+
+    /*УСЛУГИ*/
+    .services{
+        background: #0C0909 url(../images/service_bg_mobile.png) no-repeat -10% 50% / contain;
+        padding-bottom: 30px;
+    }
+
+    .title_serv{
+        font-size: 80px;
+        padding: 37% 0 20px 20px;
+    }
+
+    .table_services{
+        display: none;
+    }
+
+    .services_mobile{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        font-family: 'Discover'; 
+    }
+
+    .serv_mob{
+        width: 85%;
+        background: #1F1F1F;
+        padding: 15px;
+    }
+
+    .price{
+        font-size: 22px;
+    }
+
+    .service-name{
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    .serv_info{
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .serv_mob_desc{
+        width: 90%;
+        color: #ffffff;
+        font-size: 16px;
+        text-align: justify;
+    }
+
+    /*КОМАНДА*/
+    .team_mobile{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 0 10px;
+    }
+
+    .team{
+        background: #ffffff;
+        font-family: 'Discover';
+        font-size: 12px;
+    }
+
+    .team_bg{
+        display: none;
+    }
+
+    .team_title{
+        width: 100%;
+        padding: 30px 0;
+    }
+
+    .table_team{
+        display: none;
+    }
+
+    .team_block{
+        display: flex;
+        justify-content: space-between;
+        gap: 5px;
+    }
+
+    .team_block p{
+        width: 48%;
+        text-align: justify;
+    }
+
+    .team-photo{
+        width: 48%;
+        height: 100%;
+    }
+
+    .team_mobile p:last-child{
+        margin-bottom: 20px;
+        text-align: justify;
+    }
+    
+    /*ФУТЕР*/
+    footer{
+        background: #0C0909;
+        padding-top: 30px;
+        font-family: 'Discover';
+    }
+
+    .container1{
+        margin: 0 auto;
+        max-width: 90%;
+    }
+
+    .info{
+        display: flex;
+        justify-content: start;
+        flex-wrap: wrap;
+        width: 100%;
+        margin-bottom: 30px;
+        gap: 15px;
+    }
+
+    .title_info{
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .info_block:nth-of-type(2){
+        margin-left: 0px;
+    }
+
+    .desc_info{
+        color: #ffffff;
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .info_block{
+        margin-left: 0px;
+        width: 45%;
+        display: block;
+        align-items: start;
+    }
+
+    footer .logo-img{
+        height: 40px;
+    }
+
+    footer a.logo{
+        margin: 0;
+    }
+
+    .footer_menu{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .copyright{
+        color: #ffffff;
+        font-size: 12px;
+        order: 3;
+        text-align: center;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .social_icons{
+        gap: 10px;
+    }
+
+    .social_icons svg{
+        height: 25px;
+        width: auto;
+    }
+
+    /*ФОРМА*/
+    .modal {
+        position: fixed;
+        overflow-y: auto;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.854);
+    }
+
+    .modal-content {
+        position: absolute;
+        top: 0;
+        left: 0;
+        transform: none;
+        padding: 30px;
+        width: 85%;
+        height: auto;
+    }
+
+    form{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;  
+        color: #ffffff;
+        font-family: 'Discover';
+    }
+
+    .name_input:first-of-type label{
+        margin-top: 30px;
+    }
+
+    label{
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    form input{
+        margin-bottom: 30px;
+    }
+
+    .close {
+        top: 10px;
+        right: 15px;
+        font-size: 60px;
+    }
+
+    label, input, select, textarea {
+        display: block;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .close:hover {
+        color: #C10000;
+    }
+
+    .name_input{
+        display: block;
+    }
+
+    form button{
+        font-size: 28px;
+        padding: 15px 25px;
+        background: #C10000;
+        color: #ffffff;
+        border-radius: 25px;
+        margin: 35px auto 20px;
+        border: none;
+    }
+
+    .serv{
+        width: 70%;
+        margin-bottom: 20px;
+    }
+
+    textarea{
+        font-size: 14px;
+    }
+}
+
+/* АДАПТИВ --- ПЛАНШЕТ*/
+@media (max-width: 1024px) {
+    body{
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .container {
+        justify-content: space-between;
+        margin: 10px 30px;
+        align-items: center;
+    }
+
+    /*ХЭДЕР*/
+    .logo-img{
+    width: 75px;
+    }
+
+    .first-part,
+    .second-part {
+        display: none !important;
+    }
+    
+    .hamburger {
+        display: flex;
+    }
+
+    /*ПРИВЕТСТВИЕ*/
+    .hero{
+    background: #f0f0f0 url('../images/bg_hero_tablet.png') no-repeat top / cover;
+    padding: 55% 0 0;
+    }
+
+    .dec_text{
+    font-size: 22px;
+    max-width: 270px;
+    margin: 0 auto;
+    }
+
+    .record-btn{  
+        font-size: 24px;
+        padding: 15px;
+        margin: 20px auto 5%;   
+    }
+    /*ПРОЕКТЫ*/
+    .projects_desc{
+    background: #0C0909 url('../images/section2.png') no-repeat 20% 0% / cover;
+    padding: 9% 0 20%;
+    }
+
+    .projects_title{
+        width: 55%;
+        display: flex;
+        justify-self: end;
+        margin-right: 10%;
+    }
+
+    .projects-desc{
+    font-size: 18px;
+    margin: 20px 10% 0 0;
+    width: 45%;
+    }
+
+    .card-holder {
+    background: #0C0909 url('../images/cards_decor.png') no-repeat center / contain;
+    gap: 10px;
+    padding-bottom: 20px;
+    margin-top: -5%;
+    overflow-x: hidden;
+    }
+
+    .card{
+        background: #0C0909;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 0 20px 15px;
+        position: relative;
+    }
+
+    .card.prev-active{
+        transform: translateX(70px) scale(0.65);
+        z-index: 5;
+        filter: brightness(40%);
+    }
+
+    .card.next-active{
+        transform: translateX(-70px) scale(0.65);
+        z-index: 5;
+        filter: brightness(40%);
+    }
+
+    .card:first-of-type{
+        transform: translateX(190px) scale(0.4);
+        filter: brightness(15%);
+    }
+
+    .card:last-of-type{
+        transform: translateX(-190px) scale(0.4);
+        filter: brightness(15%);
+    }
+
+    .cover{
+        width: 180px;
+        margin-top: 15px;
+    }
+
+    .track_name{
+        font-size: 24px;
+        margin: 17px auto 0;
+    }
+
+    .artist_name{
+        font-size: 12px; 
+        margin: 5px auto 0;
+    }
+
+    .card.active .progress-bar {
+        height: 4px;
+    }
+
+    .card.active .time-info {
+        font-size: 10px;
+    }
+
+    .btn-icon{
+        width: 30px;
+        height: auto;
+    }
+
+    .play-icon, .pause-icon{
+        width: 52px;
+        height: auto;
+    }
+
+    /*О СТУДИИ*/
+    .studio{
+    background: #C10000 url('../images/bg_about.png') no-repeat left / contain;
+    }
+
+    .about_st_mobile{
+    padding-bottom: 20%;
+    max-width: 90%;
+    display: block;
+    margin: 0 auto;
+    }
+
+    .about_st{
+        display: none;
+    }
+
+    .ground{
+        max-width: 100%;
+    }
+
+    .about_textblock{
+        display: flex;
+        justify-content: space-between;
+        position: absolute;
+        top: 35%;
+        right: 0;
+        width: 100%;
+    }
+
+    .about_textblock p{
+        width: 230px;
+        font-size: 18px; 
+        padding: 0 40px;
+        text-align: justify;
+        margin-bottom: 10px;
+}
+    .about_textblock p:first-of-type{
+        text-indent: 0px;
+}
+
+    .about-desc{
+        margin-left: 30px;
+        padding-left: 0;
+        display: block;
+        justify-content: start;
+}
+    .more{
+        display: none;
+    }
+
+    .studio_inter_mobile{
+        display: block;
+        width: 100%;
+        position: absolute;
+        bottom: -30%;
+    }
+
+    .studio_inter{
+        display: none;
+    }
+
+    /*УСЛУГИ*/
+    .services{
+        background: #0C0909 url(../images/service_bg_mobile.png) no-repeat -10% 50% / contain;
+        padding-bottom: 50px;
+    }
+
+    .title_serv{
+        font-size: 100px;
+        padding: 37% 0 20px 50px;
+    }
+
+    .table_services{
+        display: none;
+    }
+
+    .services_mobile{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        font-family: 'Discover'; 
+    }
+
+    .serv_mob{
+        width: 85%;
+        background: #1F1F1F;
+        padding: 15px;
+    }
+
+    .price{
+        font-size: 22px;
+    }
+
+    .service-name{
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    .serv_info{
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .serv_mob_desc{
+        width: 85%;
+        color: #ffffff;
+        font-size: 18px;
+        text-align: justify;
+    }
+
+    /*КОМАНДА*/
+    .team{
+        font-size: 16px;
+    }
+
+    .team_title{
+        padding: 50px 0;
+    }
+
+    .table_team td{
+        width: 220px;
+        height: auto;
+    }
+
+    .table_team img:not(.td_void img){
+        width: 100%;
+        height: 100%;
+        display: block;
+    }
+
+    .team_bg{
+        position: absolute;
+        right: 5%;
+        top: 35%;
+        z-index: 1;
+        width: 40%;
+    }
+
+    .table_team tr:not(tr:nth-of-type(2)) td:nth-of-type(1){
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+    }
+
+    .table_team p:not(.team-credo p){
+    text-align: justify;
+    width: 210px;
+    }
+
+    .table_team .team-credo p{
+        text-align: justify;
+        margin-top: 25px;
+        width: 200px;
+    }
+
+    
+    /*ФУТЕР*/
+    footer{
+        background: #0C0909;
+        padding-top: 30px;
+        font-family: 'Discover';
+    }
+
+    .container1{
+        margin: 0 auto;
+        max-width: 90%;
+    }
+
+    .info{
+        display: flex;
+        justify-content: start;
+        flex-wrap: wrap;
+        width: 100%;
+        margin-bottom: 30px;
+        gap: 15px;
+    }
+
+    .title_info{
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .info_block:nth-of-type(2){
+        margin-left: 0px;
+    }
+
+    .desc_info{
+        color: #ffffff;
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .info_block{
+        margin-left: 0px;
+        width: 45%;
+        display: block;
+        align-items: start;
+    }
+
+    footer .logo-img{
+        height: 60px;
+    }
+
+    footer a.logo{
+        margin: 0;
+    }
+
+    .footer_menu{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .copyright{
+        color: #ffffff;
+        font-size: 16px;
+        order: 3;
+        text-align: center;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .social_icons{
+        gap: 20px;
+    }
+
+    .social_icons svg{
+        height: 35px;
+        width: auto;
+    }
+
+    /*ФОРМА*/
+    .modal {
+        position: fixed;
+        overflow-y: auto;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.854);
+    }
+
+    .modal-content {
+        position: absolute;
+        top: 0;
+        left: 0;
+        transform: none;
+        padding: 30px;
+        width: 85%;
+        height: auto;
+    }
+
+    form{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;  
+        color: #ffffff;
+        font-family: 'Discover';
+    }
+
+    .name_input:first-of-type label{
+        margin-top: 30px;
+    }
+
+    label{
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    form input{
+        margin-bottom: 30px;
+    }
+
+    .close {
+        top: 10px;
+        right: 15px;
+        font-size: 60px;
+    }
+
+    label, input, select, textarea {
+        display: block;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .close:hover {
+        color: #C10000;
+    }
+
+    .name_input{
+        display: block;
+    }
+
+    form button{
+        font-size: 28px;
+        padding: 15px 25px;
+        background: #C10000;
+        color: #ffffff;
+        border-radius: 25px;
+        margin: 35px auto 20px;
+        border: none;
+    }
+
+    .serv{
+        width: 70%;
+        margin-bottom: 20px;
+    }
+
+    textarea{
+        font-size: 14px;
+    }
+}
